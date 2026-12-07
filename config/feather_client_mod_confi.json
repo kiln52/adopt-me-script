@@ -1,0 +1,7 @@
+{
+  "package": "feather-client-mod-config",
+  "target": "Feather Client",
+  "version": "v3.8.6",
+  "arch": "x86_64",
+  "salt": "42ddbd"
+}
