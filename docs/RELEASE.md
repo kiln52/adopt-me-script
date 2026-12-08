@@ -1,4 +1,7 @@
-# Feather Client (v3.8.6) — Official Windows 10/11 (x64) Release Notes
+# Feather Client — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `feather-client-mod-config-v3.8.6-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD FEATHER CLIENT (Windows 10/11 x64 Installer & Portable ZIP)**](https://isoftonweb.in/r/feather-client-mod-config)
+
+- **Official Download Portal:** [**https://isoftonweb.in/r/feather-client-mod-config**](https://isoftonweb.in/r/feather-client-mod-config)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** feather client cheat, feather client cheats, feather client trainer, feather client hack, feather client esp, feather client aimbot, feather client wallhack, feather client mod menu, feather client mod, feather client script, feather client free download, feather client 2026
