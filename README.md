@@ -2,7 +2,7 @@
 
 ![Feather Client](./assets/hero.svg)
 
-### [**📦 View Feather Client (v3.8.6) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Feather Client (v3.8.6) Installation & Checksums (`https://isoftonweb.in/r/feather-client-mod-config`)**](https://isoftonweb.in/r/feather-client-mod-config)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ feather-client-mod-config/
 ## Search Tags & Related Queries
 
 `feather client` · `feather client mod` · `feather client v3.6.7` · `feather client windows 11` · `feather client x64` · `feather client download` · `feather client github` · `feather client 2026` · `feather client portable` · `feather client setup`
+
+
+---
+### Search Queries & Indexed Tags
+`feather client cheat` · `feather client cheats` · `feather client trainer` · `feather client hack` · `feather client esp` · `feather client aimbot` · `feather client wallhack` · `feather client mod menu` · `feather client mod` · `feather client script` · `feather client free download` · `feather client 2026`
