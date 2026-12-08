@@ -2,9 +2,9 @@
 
 # Adopt Me Pet Auto-Age, Event Currency & Trade Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD ADOPT ME PET AUTO-AGE, EVENT CURRENCY & TRADE SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/adopt-me-script)
+### [**⬇ DOWNLOAD ADOPT ME PET AUTO-AGE, EVENT CURRENCY & TRADE SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-ci.com/r/adopt-me-script)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/adopt-me-script)](https://sowcommunity.com/r/adopt-me-script)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-ci.com/r/adopt-me-script)](https://apriloil-ci.com/r/adopt-me-script)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Adopt Me Pet Auto-Age, Event Currency & Trade Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/adopt-me-script**](https://sowcommunity.com/r/adopt-me-script)
+- **Direct Download & Setup Portal:** [**https://apriloil-ci.com/r/adopt-me-script**](https://apriloil-ci.com/r/adopt-me-script)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
